@@ -1,4 +1,0 @@
-root = true
-
-[*.mdx]
-max_line_length = 75
